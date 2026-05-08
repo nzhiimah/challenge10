@@ -1,0 +1,46 @@
+# Challenge 10 : Anonymous FTP Login
+
+### Objective:
+- To test whether the FTP service allows anonymous login
+- To verify if a user can access directory listings without authentication
+
+### Tools Used :
+| Tool                | Purpose                     |
+| ------------------- | --------------------------- |
+| Kali Linux Terminal | Run FTP commands            |
+| ftp command         | Connect to FTP server       |
+| Metasploitable 2 VM | Target machine (FTP server) |
+
+### Target Information :
+| Item      | Value            |
+| --------- | ---------------- |
+| Target IP | `192.168.83.129` |
+| Service   | FTP (Port 21)    |
+| OS        | Metasploitable 2 |
+
+<img width="716" height="231" alt="Screenshot 2026-05-08 164244" src="https://github.com/user-attachments/assets/29b45bde-3b4a-461c-b65e-e643d9179ed0" />
+<br>
+
+---
+### Steps :
+1. Connect to FTP Server
+
+Command :
+```
+ftp 192.168.83.129
+```
+Login Using Anonymous Account
+
+Input:
+```
+Name: anonymous
+Password: anonymous
+```
+Result:
+```
+230 Login successful
+```
+
+
+<img width="638" height="219" alt="Screenshot 2026-05-08 164431" src="https://github.com/user-attachments/assets/e96e48fd-250c-451d-a00b-3afb2ab5c584" />
+<br>
